@@ -1,0 +1,82 @@
+name: Migrate verified Apologists project
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/migrate.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: apologists-migration
+  cancel-in-progress: false
+jobs:
+  migrate:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Import exact independent project source
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ ! -f app/build.gradle ]]; then
+            git clone --no-checkout https://github.com/famous37/apostolic-fathers-upckp-android.git "$RUNNER_TEMP/source"
+            git -C "$RUNNER_TEMP/source" checkout --detach cc747880d173ad1b070556bfdbbd347a662ffeea
+            test "$(git -C "$RUNNER_TEMP/source" rev-parse HEAD)" = "cc747880d173ad1b070556bfdbbd347a662ffeea"
+            mkdir -p "$RUNNER_TEMP/project-copy"
+            git -C "$RUNNER_TEMP/source" archive HEAD | tar -x -C "$RUNNER_TEMP/project-copy"
+            rsync -a --exclude='.github' "$RUNNER_TEMP/project-copy/" ./
+            python3 tools/verify_library.py
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add -A
+            git commit -m "Import verified Apologists 1.0.1 project and complete offline corpus"
+            git push origin HEAD:main
+          fi
+          python3 tools/verify_library.py
+          node --check app/src/main/assets/app.js
+      - name: Obtain original-key migration release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          tag=apologists-v1.0.1
+          if gh release view "$tag" >/dev/null 2>&1; then exit 0; fi
+          mkdir -p verified
+          for attempt in $(seq 1 90); do
+            if gh release view "$tag" --repo famous37/apostolic-fathers-upckp-android >/dev/null 2>&1; then
+              gh release download "$tag" --repo famous37/apostolic-fathers-upckp-android --dir verified
+              break
+            fi
+            sleep 10
+          done
+          cd verified
+          test -s Apologists-1.0.1-signed.apk
+          test -s Apologists-1.0.1-signed.aab
+          test -s store-listing.zip
+          sha256sum -c SHA256SUMS.txt
+          grep -Fxq 1d051a46bd06fa09612471299cee6191513ad948f0e37019f462a11b5096e4fd certificate-sha256.txt
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: android-actions/setup-android@v3
+        with:
+          packages: 'platform-tools build-tools;36.0.0'
+          log-accepted-android-sdk-licenses: 'false'
+      - name: Verify binaries independently and publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          tag=apologists-v1.0.1
+          if gh release view "$tag" >/dev/null 2>&1; then exit 0; fi
+          pinned=1d051a46bd06fa09612471299cee6191513ad948f0e37019f462a11b5096e4fd
+          cd verified
+          "$ANDROID_HOME/build-tools/36.0.0/apksigner" verify --print-certs Apologists-1.0.1-signed.apk | tee "$RUNNER_TEMP/apk-cert.txt"
+          grep -iE "certificate SHA-256 digest: $pinned" "$RUNNER_TEMP/apk-cert.txt"
+          "$ANDROID_HOME/build-tools/36.0.0/aapt" dump badging Apologists-1.0.1-signed.apk | grep -F "package: name='ua.famous37.apologists' versionCode='10005' versionName='1.0.1'"
+          jarsigner -J-Duser.language=en -verify Apologists-1.0.1-signed.aab | grep -F 'jar verified.'
+          actual=$(keytool -printcert -rfc -jarfile Apologists-1.0.1-signed.aab | openssl x509 -outform DER | sha256sum | awk '{print $1}')
+          [[ "$actual" == "$pinned" ]]
+          gh release create "$tag" *.apk *.aab SHA256SUMS.txt certificate-sha256.txt store-listing.zip --target "$(git rev-parse HEAD)" --latest --title "Апологети · 1.0.1" --notes 'Стабільна версія з автономними бібліотеками UA/EN, постійним цифровим підписом та оновленнями з окремого репозиторію. APK для Android, AAB для Google Play, описи та скріншоти в store-listing.zip.'
