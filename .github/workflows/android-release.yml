@@ -2,7 +2,7 @@ name: Apologists signed Android release
 on:
   push:
     branches: [main]
-    paths: ['app/**', 'tools/**', 'store-assets/**', 'build.gradle', 'settings.gradle', 'gradle.properties']
+    paths: ['app/**', 'tools/**', 'store-assets/icon.png', 'store-assets/icon.svg', 'build.gradle', 'settings.gradle', 'gradle.properties']
   workflow_dispatch:
 permissions:
   contents: read

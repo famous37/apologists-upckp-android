@@ -1,7 +1,49 @@
-# Апологети / Apologists
+# Apologists · Апологети
 
-Stable release 1.0.1 (10005), package ua.famous37.apologists. 17 Ukrainian reading units and 16 English units, offline. Signed GitHub APK: daily and manual update checks restricted to Apologists release tags. Signed Google Play AAB: no external updater or network permissions. Independent repository: https://github.com/famous37/apologists-upckp-android. Version 1.0.1 migrates update checks to the new repository. Existing signing key and package ID are unchanged.
+<p align="center"><img src="store-assets/icon.png" width="112" alt="Apologists icon"></p>
 
-Privacy policy: https://famous37.github.io/kalendar-upckp-android/privacy-apologety.html
+[English](#english) · [Українська](#українська)
 
-Store listing, artwork and browser-captured reader screenshots are included in store-listing.zip on the release page. CI validates corpus integrity, offline reader behavior, Android lint and signing certificates. Physical Android testing and Play Console submission remain required.
+## English
+
+Apologists is an offline library of early Christian writings. Discover the works of Aristides, Justin Martyr, Tatian, Athenagoras, Theophilus of Antioch, Minucius Felix and other early Christian authors, whose writings explain and defend the Christian faith.
+
+The Ukrainian collection includes 15 works and volumes and two supplementary articles from the 2010 Kyiv Patriarchate edition. The English collection includes 16 reading units from historical translations.
+
+• Ukrainian and English texts and interface.
+• Offline reading and full-text search.
+• Bookmarks and saved reading position.
+• Copy and share passages with author attribution.
+• Light, dark and sepia themes, adjustable text and full-screen reading.
+
+No advertising or registration. Developed by Vasyl Shlemko.
+
+**Translations and editions.** Ukrainian edition: Kyiv Patriarchate, 2010, edited by Patriarch Filaret. Translators: Archpriest Kostiantyn Lozinskyi, Andrii Khromiak and Kostiantyn Moskaliuk. Introduction by Oleksandr Myronchuk. English texts: historical Ante-Nicene Fathers translations and the 1891 Syriac version of Aristides.
+
+[Download Android APK](https://github.com/famous37/apologists-upckp-android/releases/latest) · [Privacy policy](https://famous37.github.io/kalendar-upckp-android/privacy-apologety.html) · [Feedback](https://github.com/famous37/apologists-upckp-android/issues)
+
+## Українська
+
+Апологети — автономна бібліотека творів ранньохристиянських письменників. Читайте праці Аристида, святого Іустина Філософа, Татіана, Афінагора, святого Феофіла Антіохійського, Минуція Фелікса та інших авторів, які захищали й пояснювали християнську віру.
+
+Українська бібліотека містить 15 творів і книг та дві додаткові статті з видання УПЦ Київського Патріархату 2010 року. Англійська бібліотека містить 16 текстів в історичних перекладах.
+
+• Українські й англійські тексти та інтерфейс.
+• Читання без інтернету та повнотекстовий пошук.
+• Закладки та збереження місця читання.
+• Копіювання й поширення уривків із зазначенням автора.
+• Світла, темна та сепія, налаштування шрифту й повноекранне читання.
+
+Без реклами та реєстрації. Розробник — Василь Шлемко.
+
+**Переклади та видання.** Українське видання УПЦ Київського Патріархату, Київ, 2010, за редакцією Патріарха Філарета. Перекладачі: протоієрей Костянтин Лозінський, Андрій Хромяк та Костянтин Москалюк. Автор вступної статті — Олександр Мирончук. Англомовна бібліотека: історичні переклади Ante-Nicene Fathers та сирійська версія Апології Аристида (1891).
+
+[Завантажити APK](https://github.com/famous37/apologists-upckp-android/releases/latest) · [Політика конфіденційності](https://famous37.github.io/kalendar-upckp-android/privacy-apologety.html) · [Відгуки та пропозиції](https://github.com/famous37/apologists-upckp-android/issues)
+
+## Downloads / Завантаження
+
+[Releases / Релізи](https://github.com/famous37/apologists-upckp-android/releases/latest) — Android APK, Google Play AAB, store graphics and screenshots / графіка та скріншоти.
+
+The GitHub edition supports online update checks. The Google Play edition uses Play updates. / Версія GitHub підтримує онлайн-перевірку оновлень. Версія Google Play оновлюється через магазин.
+
+[Google Play materials / Матеріали Google Play](store-assets/PLAY-CONSOLE.md)

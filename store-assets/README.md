@@ -1,3 +1,9 @@
-# Google Play icon
+# Store assets / Матеріали магазину
 
-`icon.png`: 512 × 512, 8-bit RGBA (32 bits/pixel), square, opaque background, no baked-in rounding or shadow. `icon.svg`: editable master. Android uses separate 108 dp foreground/background and a monochrome layer on API 33+. The anchor geometry is confined to the 66 dp safe zone. No APK/AAB build or launcher-device test is implied by these assets.
+- [English listing](listing-en.txt)
+- [Український опис](listing-uk.txt)
+- [Play Console guide](PLAY-CONSOLE.md)
+- [Icon, 512 × 512](icon.png)
+- [Release archive: graphics and screenshots](https://github.com/famous37/apologists-upckp-android/releases/latest)
+
+The release archive contains screenshots generated from the bundled reader at phone and tablet viewport sizes in both languages, and a 1024 × 500 feature graphic. The APK/AAB and assets are available separately on the release page.
