@@ -61,10 +61,10 @@ jobs:
           trap 'rm -f "$ANDROID_KEYSTORE_PATH"' EXIT
           printf '%s' "$ANDROID_KEYSTORE_BASE64" | base64 --decode > "$ANDROID_KEYSTORE_PATH"
           unset ANDROID_KEYSTORE_BASE64
-          pinned=1d051a46bd06fa09612471299cee6191513ad948f0e37019f462a11b5096e4fd
+          pinned=121a6259343dfc66c8e206a3cfeba78556e69abc6cf67063da97313412ec01f7
           store_cert=$(keytool -exportcert -keystore "$ANDROID_KEYSTORE_PATH" -storepass:env ANDROID_KEYSTORE_PASSWORD -alias "$ANDROID_KEY_ALIAS" | sha256sum | awk '{print $1}')
           if [[ "$store_cert" != "$pinned" ]]; then
-            echo "::error::GitHub keystore certificate $store_cert differs from the original expected certificate $pinned. Restore the original keystore secret from the previous project; do not regenerate the key."
+            echo "::error::GitHub keystore certificate $store_cert differs from the pinned permanent certificate $pinned. Restore the dedicated Apologists keystore secret; do not regenerate the key."
             exit 1
           fi
           gradle --no-daemon :app:assembleRelease
@@ -133,7 +133,7 @@ jobs:
           mv release-bundle/signed-release signed-release
           cp release-bundle/store-listing.zip store-listing.zip
           (cd signed-release && sha256sum -c SHA256SUMS.txt)
-          grep -Fxq '1d051a46bd06fa09612471299cee6191513ad948f0e37019f462a11b5096e4fd' signed-release/certificate-sha256.txt
+          grep -Fxq '121a6259343dfc66c8e206a3cfeba78556e69abc6cf67063da97313412ec01f7' signed-release/certificate-sha256.txt
           version=$(sed -n "s/^[[:space:]]*versionName '\([^']*\)'[[:space:]]*$/\1/p" app/build.gradle)
           [[ "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+(-[a-zA-Z0-9.]+)?$ ]]
           tag="apologists-v$version"
@@ -144,4 +144,4 @@ jobs:
           cp signed-release/Apologists-signed.apk "Apologists-$version-signed.apk"
           cp signed-release/Apologists-signed.aab "Apologists-$version-signed.aab"
           sha256sum "Apologists-$version-signed.apk" "Apologists-$version-signed.aab" > SHA256SUMS.txt
-          gh release create "$tag" "Apologists-$version-signed.apk" "Apologists-$version-signed.aab" SHA256SUMS.txt signed-release/certificate-sha256.txt store-listing.zip --target "$GITHUB_SHA" --latest --title "Апологети · $version (постійний підпис)" --notes 'Стабільна версія. Постійний підпис APK та AAB перевірено. Повні українські тексти з наданого архіву й англомовна офлайн-бібліотека. APK для GitHub зберігає щоденну перевірку оновлень; AAB для Google Play не має зовнішнього оновлювача та мережевих дозволів. Додано двомовне пояснення символу якоря, покращено відновлення позиції читання та доступність закладок. Позиція читання і закладки зберігаються.'
+          gh release create "$tag" "Apologists-$version-signed.apk" "Apologists-$version-signed.aab" SHA256SUMS.txt signed-release/certificate-sha256.txt store-listing.zip --target "$GITHUB_SHA" --latest --title "Апологети · $version (постійний підпис)" --notes 'Стабільна версія. Постійний підпис APK та AAB перевірено. Для оновлення з APK 1.0.1 зі старим сертифікатом необхідна міграція або чиста інсталяція. Повні українські тексти з наданого архіву й англомовна офлайн-бібліотека. APK для GitHub зберігає щоденну перевірку оновлень; AAB для Google Play не має зовнішнього оновлювача та мережевих дозволів. Додано двомовне пояснення символу якоря, покращено відновлення позиції читання та доступність закладок. Позиція читання і закладки зберігаються.'
