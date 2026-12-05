@@ -1,0 +1,6 @@
+<en-US>
+Added the history and meaning of the early Christian anchor symbol in About. Improved reading position restoration, bookmark accessibility and stable update selection. Updated bilingual privacy and store information.
+</en-US>
+<uk>
+Додано історію та значення давньохристиянського символу якоря. Покращено збереження місця читання, доступність закладок і вибір стабільних оновлень. Оновлено двомовну політику та матеріали Google Play.
+</uk>

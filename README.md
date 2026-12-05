@@ -18,6 +18,10 @@ The Ukrainian collection includes 15 works and volumes and two supplementary art
 
 No advertising or registration. Developed by Vasyl Shlemko.
 
+**Icon.** The anchor icon recalls the early Christian symbol of steadfast hope in Christ (Hebrews 6:19–20). Clement of Alexandria also mentions the anchor in The Instructor, III.11.
+
+[Historical source: Clement of Alexandria, The Instructor III.11](https://www.newadvent.org/fathers/02093.htm).
+
 **Translations and editions.** Ukrainian edition: Kyiv Patriarchate, 2010, edited by Patriarch Filaret. Translators: Archpriest Kostiantyn Lozinskyi, Andrii Khromiak and Kostiantyn Moskaliuk. Introduction by Oleksandr Myronchuk. English texts: historical Ante-Nicene Fathers translations and the 1891 Syriac version of Aristides.
 
 [Download Android APK](https://github.com/famous37/apologists-upckp-android/releases/latest) · [Privacy policy](https://famous37.github.io/kalendar-upckp-android/privacy-apologety.html) · [Feedback](https://github.com/famous37/apologists-upckp-android/issues)
@@ -32,9 +36,13 @@ No advertising or registration. Developed by Vasyl Shlemko.
 • Читання без інтернету та повнотекстовий пошук.
 • Закладки та збереження місця читання.
 • Копіювання й поширення уривків із зазначенням автора.
-• Світла, темна та сепія, налаштування шрифту й повноекранне читання.
+• Світла, темна теми та сепія, налаштування шрифту й повноекранне читання.
 
 Без реклами та реєстрації. Розробник — Василь Шлемко.
+
+**Іконка.** Якір на іконці нагадує про давньохристиянський символ непохитної надії у Христі (Євр. 6:19–20). Климент Олександрійський згадує якір у творі «Педагог», III.11.
+
+[Першоджерело: Климент Олександрійський, «Педагог», III.11](https://www.newadvent.org/fathers/02093.htm).
 
 **Переклади та видання.** Українське видання УПЦ Київського Патріархату, Київ, 2010, за редакцією Патріарха Філарета. Перекладачі: протоієрей Костянтин Лозінський, Андрій Хромяк та Костянтин Москалюк. Автор вступної статті — Олександр Мирончук. Англомовна бібліотека: історичні переклади Ante-Nicene Fathers та сирійська версія Апології Аристида (1891).
 

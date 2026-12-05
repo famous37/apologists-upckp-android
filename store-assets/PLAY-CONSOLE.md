@@ -3,8 +3,8 @@
 | Field | Value |
 |---|---|
 | Package | ua.famous37.apologists |
-| Version | 1.0.1 |
-| Version code | 10005 |
+| Version | 1.0.2 |
+| Version code | 10006 |
 | Target SDK | 36 |
 | Category | Books & Reference |
 | Pricing | Free |
@@ -14,12 +14,12 @@
 
 ## Submission files
 
-- [Signed AAB](https://github.com/famous37/apologists-upckp-android/releases/download/apologists-v1.0.1/Apologists-1.0.1-signed.aab)
+- [Signed AAB](https://github.com/famous37/apologists-upckp-android/releases/download/apologists-v1.0.2/Apologists-1.0.2-signed.aab)
 - [English listing](listing-en.txt) and [Ukrainian listing](listing-uk.txt)
 - [512 × 512 icon](icon.png)
-- [Store archive](https://github.com/famous37/apologists-upckp-android/releases/download/apologists-v1.0.1/store-listing.zip): feature graphic 1024 × 500 and 20 localized phone/tablet captures, five per language and screen size. Use the updated listing files from this repository rather than any earlier copies in the release archive.
+- [Store archive](https://github.com/famous37/apologists-upckp-android/releases/download/apologists-v1.0.2/store-listing.zip): feature graphic 1024 × 500 and 24 localized phone/tablet captures, six per language and screen size. Use the updated listing files from this repository rather than any earlier copies in the release archive.
 
-Use separate localized screenshots for en-US and uk-UA (select Ukrainian in Play Console). Captures are from the actual bundled HTML reader in Chromium, not from a physical Android device. Check the native appearance before submission.
+Use separate localized screenshots for en-US and uk (select Ukrainian in Play Console). Captures are from the actual bundled HTML reader in Chromium, not from a physical Android device. Check the native appearance before submission.
 
 ## App content and privacy
 
@@ -29,6 +29,6 @@ Add your real support email in Play Console. Complete any account-specific testi
 
 ## Signing and future updates
 
-The published APK and AAB have been verified using the existing permanent certificate. Future independent builds require the same four repository secrets: ANDROID_KEYSTORE_BASE64, ANDROID_KEYSTORE_PASSWORD, ANDROID_KEY_ALIAS, ANDROID_KEY_PASSWORD. Do not generate a replacement key. Configure them privately under Settings → Secrets and variables → Actions. The existing published AAB is not affected by missing repository secrets.
+The previous 1.0.1 APK and AAB were verified using the existing permanent certificate. The 1.0.2 files are available only after the signed release workflow succeeds. Future independent builds require the same four repository secrets: ANDROID_KEYSTORE_BASE64, ANDROID_KEYSTORE_PASSWORD, ANDROID_KEY_ALIAS, ANDROID_KEY_PASSWORD. Do not generate a replacement key. Configure them privately under Settings → Secrets and variables → Actions. The previously published 1.0.1 AAB is not affected by missing repository secrets.
 
 Official requirements: https://support.google.com/googleplay/android-developer/answer/9859152 and https://support.google.com/googleplay/android-developer/answer/9866151.
