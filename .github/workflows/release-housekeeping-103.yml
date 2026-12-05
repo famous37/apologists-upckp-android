@@ -1,0 +1,31 @@
+name: Apologists 1.0.3 release housekeeping
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/release-housekeeping-103.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  housekeeping:
+    runs-on: ubuntu-latest
+    if: github.ref == 'refs/heads/main'
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify current release, refresh description and remove superseded releases
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          keep=apologists-v1.0.3
+          latest=$(gh api "repos/$GITHUB_REPOSITORY/releases/latest" --jq .tag_name)
+          [[ "$latest" == "$keep" ]]
+          gh release view "$keep" --json assets,isDraft,isPrerelease | jq -e '(.isDraft == false) and (.isPrerelease == false) and ([.assets[].name] | index("Apologists-1.0.3-signed.apk") != null and index("Apologists-1.0.3-signed.aab") != null and index("certificate-sha256.txt") != null)' >/dev/null
+          gh release edit "$keep" --title "Апологети / Apologists · 1.0.3 Stable" --notes-file RELEASE.md --latest
+          for old in apologists-v1.0.1 apologists-v1.0.2; do
+            if gh release view "$old" >/dev/null 2>&1; then
+              gh release delete "$old" --yes
+            fi
+          done
+          gh release list --limit 20

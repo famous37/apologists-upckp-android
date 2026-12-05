@@ -4,11 +4,15 @@
 
 [English](#english) · [Українська](#українська)
 
+**1.0.3 Stable** · Android · UA / EN
+
+[Download APK](https://github.com/famous37/apologists-upckp-android/releases/download/apologists-v1.0.3/Apologists-1.0.3-signed.apk) · [Google Play AAB](https://github.com/famous37/apologists-upckp-android/releases/download/apologists-v1.0.3/Apologists-1.0.3-signed.aab)
+
 ## English
 
 Apologists is an offline library of early Christian writings. Discover the works of Aristides, Justin Martyr, Tatian, Athenagoras, Theophilus of Antioch, Minucius Felix and other early Christian authors, whose writings explain and defend the Christian faith.
 
-The Ukrainian collection includes 15 works and volumes and two supplementary articles from the 2010 Kyiv Patriarchate edition. The English collection includes 12 reading units from historical translations.
+The Ukrainian collection includes 15 works and volumes and two supplementary articles from the 2010 Kyiv Patriarchate edition. The English collection includes 12 reading units from historical translations. Tertullian’s English works are reserved for a separate application.
 
 • Ukrainian and English texts and interface.
 • Offline reading and full-text search.
@@ -16,7 +20,7 @@ The Ukrainian collection includes 15 works and volumes and two supplementary art
 • Copy and share passages with author attribution.
 • Light, dark and sepia themes, adjustable text and full-screen reading.
 
-No advertising or registration. Developed by Vasyl Shlemko.
+Free, with no advertising or registration. Developed by Vasyl Shlemko.
 
 **Icon.** The anchor icon recalls the early Christian symbol of steadfast hope in Christ (Hebrews 6:19–20). Clement of Alexandria also mentions the anchor in The Instructor, III.11.
 
@@ -30,7 +34,7 @@ No advertising or registration. Developed by Vasyl Shlemko.
 
 Апологети — автономна бібліотека творів ранньохристиянських письменників. Читайте праці Аристида, святого Іустина Філософа, Татіана, Афінагора, святого Феофіла Антіохійського, Минуція Фелікса та інших авторів, які захищали й пояснювали християнську віру.
 
-Українська бібліотека містить 15 творів і книг та дві додаткові статті з видання УПЦ Київського Патріархату 2010 року. Англійська бібліотека містить 12 текстів в історичних перекладах.
+Українська бібліотека містить 15 творів і книг та дві додаткові статті з видання УПЦ Київського Патріархату 2010 року. Англійська бібліотека містить 12 текстових одиниць в історичних перекладах. Англомовні твори Тертуліана вилучено для окремого застосунка.
 
 • Українські й англійські тексти та інтерфейс.
 • Читання без інтернету та повнотекстовий пошук.
@@ -38,7 +42,7 @@ No advertising or registration. Developed by Vasyl Shlemko.
 • Копіювання й поширення уривків із зазначенням автора.
 • Світла, темна теми та сепія, налаштування шрифту й повноекранне читання.
 
-Без реклами та реєстрації. Розробник — Василь Шлемко.
+Безкоштовно, без реклами та реєстрації. Розробник — Василь Шлемко.
 
 **Іконка.** Якір на іконці нагадує про давньохристиянський символ непохитної надії у Христі (Євр. 6:19–20). Климент Олександрійський згадує якір у творі «Педагог», III.11.
 
