@@ -8,7 +8,7 @@
 
 Apologists is an offline library of early Christian writings. Discover the works of Aristides, Justin Martyr, Tatian, Athenagoras, Theophilus of Antioch, Minucius Felix and other early Christian authors, whose writings explain and defend the Christian faith.
 
-The Ukrainian collection includes 15 works and volumes and two supplementary articles from the 2010 Kyiv Patriarchate edition. The English collection includes 16 reading units from historical translations.
+The Ukrainian collection includes 15 works and volumes and two supplementary articles from the 2010 Kyiv Patriarchate edition. The English collection includes 12 reading units from historical translations.
 
 • Ukrainian and English texts and interface.
 • Offline reading and full-text search.
@@ -30,7 +30,7 @@ No advertising or registration. Developed by Vasyl Shlemko.
 
 Апологети — автономна бібліотека творів ранньохристиянських письменників. Читайте праці Аристида, святого Іустина Філософа, Татіана, Афінагора, святого Феофіла Антіохійського, Минуція Фелікса та інших авторів, які захищали й пояснювали християнську віру.
 
-Українська бібліотека містить 15 творів і книг та дві додаткові статті з видання УПЦ Київського Патріархату 2010 року. Англійська бібліотека містить 16 текстів в історичних перекладах.
+Українська бібліотека містить 15 творів і книг та дві додаткові статті з видання УПЦ Київського Патріархату 2010 року. Англійська бібліотека містить 12 текстів в історичних перекладах.
 
 • Українські й англійські тексти та інтерфейс.
 • Читання без інтернету та повнотекстовий пошук.

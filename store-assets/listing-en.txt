@@ -4,7 +4,7 @@ Short description: Early Christian writings in Ukrainian and English. Read offli
 Full description:
 Apologists is an offline library of early Christian writings. Discover the works of Aristides, Justin Martyr, Tatian, Athenagoras, Theophilus of Antioch, Minucius Felix and other early Christian authors, whose writings explain and defend the Christian faith.
 
-The Ukrainian collection includes 15 works and volumes and two supplementary articles from the 2010 Kyiv Patriarchate edition. The English collection includes 16 reading units from historical translations.
+The Ukrainian collection includes 15 works and volumes and two supplementary articles from the 2010 Kyiv Patriarchate edition. The English collection includes 12 reading units from historical translations.
 
 • Ukrainian and English texts and interface.
 • Offline reading and full-text search.
