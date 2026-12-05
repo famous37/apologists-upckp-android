@@ -21,8 +21,8 @@ for(const [kind,width,height,scale] of [['phone',360,640,3],['tablet',640,1024,2
   await page.locator('#nav [data-view="search"]').click();await page.locator('input[type="search"]').fill(lang==='uk'?'Бог':'God');await page.locator('.result').first().waitFor();await shot('04-search');await page.locator('.result').first().click();await page.locator('article.reading .para').first().waitFor();
   await page.locator('#focusReader').click();assert.equal(await page.evaluate(()=>focusMode),true);await page.locator('article.reading .para').first().click();assert.equal(await page.evaluate(()=>focusMode),false);
   await page.locator('#topSettings').click();await page.locator('select').first().selectOption('dark');await shot('05-dark-theme');
-  await page.locator('#topAbout').click();await page.locator('.privacy-panel').waitFor();assert.equal(await page.locator('.update-panel').count(),0);
-  await page.locator('#language').click();assert.equal(await page.evaluate(()=>language),lang==='uk'?'en':'uk');
+  await page.locator('#topAbout').click();await page.locator('.privacy-panel').waitFor();assert.equal(await page.locator('.symbol-panel h2').textContent(),lang==='uk'?'Якір — символ надії':'The anchor — a symbol of hope');await page.waitForFunction(()=>{const i=document.querySelector('.symbol-panel img');return i&&i.complete&&i.naturalWidth>0});assert.match(await page.locator('.symbol-panel').textContent(),lang==='uk'?/Євр\. 6:19–20/:/Hebrews 6:19–20/);assert.match(await page.locator('#main').textContent(),/1\.0\.2/);await shot('06-about');assert.equal(await page.locator('.update-panel').count(),0);
+  await page.locator('#language').click();assert.equal(await page.locator('.symbol-panel h2').textContent(),lang==='uk'?'The anchor — a symbol of hope':'Якір — символ надії');assert.equal(await page.evaluate(()=>language),lang==='uk'?'en':'uk');
   await page.reload();assert.equal(await page.evaluate(()=>language),lang==='uk'?'en':'uk');
   assert.deepEqual(errors,[]);await context.close();console.log(kind,lang,'offline reader validated');
  }

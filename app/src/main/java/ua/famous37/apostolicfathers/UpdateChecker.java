@@ -76,11 +76,11 @@ final class UpdateChecker {
             long best=local;String tag="",url="";
             for(int i=0;i<releases.length();i++){
                 JSONObject release=releases.getJSONObject(i);
-                if(release.optBoolean("draft"))continue;
+                if(release.optBoolean("draft") || release.optBoolean("prerelease"))continue;
                 String candidate=release.optString("tag_name");
                 if(!candidate.startsWith("apologists-v"))continue;
                 long rank=version(candidate.substring("apologists-".length()));if(rank<=best)continue;
-                String name=candidate.substring("apologists-v".length()),expected=PREFIX+candidate+"/Apologists-"+name+"-signed.apk";
+                String name=candidate.substring("apologists-v".length());if(name.contains("-"))continue;String expected=PREFIX+candidate+"/Apologists-"+name+"-signed.apk";
                 JSONArray assets=release.optJSONArray("assets");if(assets==null)continue;
                 for(int k=0;k<assets.length();k++){
                     JSONObject asset=assets.getJSONObject(k);
