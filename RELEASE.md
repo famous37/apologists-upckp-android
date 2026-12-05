@@ -1,5 +1,7 @@
 # Апологети / Apologists — 1.0.3 Stable
 
+**[🌐 Браузерна версія / Web reader](https://famous37.github.io/apologists-upckp-android/)**
+
 ## Українська
 
 Автономна бібліотека творів ранньохристиянських апологетів II–III століть та інших ранньохристиянських авторів.
@@ -10,6 +12,8 @@
 - Повнотекстовий пошук, закладки, збереження місця читання, копіювання та поширення цитат.
 - Світла, темна теми та сепія; налаштування шрифту; повноекранне читання.
 - Двомовне пояснення символу якоря (Євр. 6:19–20).
+
+Доступно також у браузері без встановлення: адаптивний інтерфейс, локальні закладки, пошук та автономне читання після кешування.
 
 Безкоштовно, без реклами та реєстрації.
 
@@ -23,9 +27,13 @@ An offline library of early Christian apologists and other early Christian write
 - Light, dark and sepia themes, adjustable typography and full-screen reading.
 - Bilingual explanation of the early Christian anchor symbol.
 
+Also available in your browser without installation: responsive interface, local bookmarks, search and offline reading after caching.
+
 Free, without ads or registration.
 
 ## Downloads / Завантаження
+
+- [Web reader / Браузерна версія](https://famous37.github.io/apologists-upckp-android/)
 
 - APK — Android / GitHub distribution.
 - AAB — Google Play distribution (no network permissions or external updater).
@@ -36,5 +44,7 @@ Permanent signing certificate verified. Compatible with version 1.0.2.
 Version code: 10007 · Target SDK: 36.
 
 [Privacy policy / Політика конфіденційності](https://famous37.github.io/kalendar-upckp-android/privacy-apologety.html)
+
+[Web privacy policy / Політика вебверсії](https://famous37.github.io/apologists-upckp-android/privacy.html)
 
 Developer / Розробник: Vasyl Shlemko / Василь Шлемко.

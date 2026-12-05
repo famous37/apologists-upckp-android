@@ -4,13 +4,15 @@
 
 [English](#english) · [Українська](#українська)
 
-**1.0.3 Stable** · Android · UA / EN
+**1.0.3 Stable** · Android + Web · UA / EN
 
 [Web reader / Браузерна версія](https://famous37.github.io/apologists-upckp-android/) — responsive, offline-capable / адаптивне читання, підтримка офлайн.
 
 [Download APK](https://github.com/famous37/apologists-upckp-android/releases/download/apologists-v1.0.3/Apologists-1.0.3-signed.apk) · [Google Play AAB](https://github.com/famous37/apologists-upckp-android/releases/download/apologists-v1.0.3/Apologists-1.0.3-signed.aab)
 
 ## English
+
+**[Read in your browser](https://famous37.github.io/apologists-upckp-android/)** — no installation required. Responsive on phones, tablets and computers; offline reading after the first successful download and cache setup.
 
 Apologists is an offline library of early Christian writings. Discover the works of Aristides, Justin Martyr, Tatian, Athenagoras, Theophilus of Antioch, Minucius Felix and other early Christian authors, whose writings explain and defend the Christian faith.
 
@@ -33,6 +35,8 @@ Free, with no advertising or registration. Developed by Vasyl Shlemko.
 [Download Android APK](https://github.com/famous37/apologists-upckp-android/releases/latest) · [Privacy policy](https://famous37.github.io/kalendar-upckp-android/privacy-apologety.html) · [Feedback](https://github.com/famous37/apologists-upckp-android/issues)
 
 ## Українська
+
+**[Читати у браузері](https://famous37.github.io/apologists-upckp-android/)** — без встановлення, на смартфонах, планшетах і комп’ютерах. Після першого завантаження та кешування доступне автономне читання.
 
 Апологети — автономна бібліотека творів ранньохристиянських письменників. Читайте праці Аристида, святого Іустина Філософа, Татіана, Афінагора, святого Феофіла Антіохійського, Минуція Фелікса та інших авторів, які захищали й пояснювали християнську віру.
 

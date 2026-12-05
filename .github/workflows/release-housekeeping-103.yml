@@ -2,7 +2,7 @@ name: Apologists 1.0.3 release housekeeping
 on:
   push:
     branches: [main]
-    paths: ['.github/workflows/release-housekeeping-103.yml']
+    paths: ['.github/workflows/release-housekeeping-103.yml', 'RELEASE.md']
   workflow_dispatch:
 permissions:
   contents: write
