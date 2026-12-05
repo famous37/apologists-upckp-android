@@ -1,0 +1,39 @@
+name: Publish Apologists web edition
+on:
+  push:
+    branches: [main]
+    paths: ['app/src/main/assets/**', 'store-assets/icon.png', 'web/**', 'tools/build_web.py', 'tools/test_web.cjs', '.github/workflows/deploy-apologists-pages.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: apologists-pages
+  cancel-in-progress: true
+jobs:
+  deploy:
+    runs-on: ubuntu-24.04
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: python3 -m pip install Pillow
+      - run: python3 tools/verify_library.py && python3 tools/build_web.py
+      - run: node --check web-dist/app.js && node --check web-dist/web.js && node --check web-dist/sw.js
+      - run: |
+          npm install --no-save --no-package-lock playwright@1.56.1
+          npx playwright install --with-deps chromium
+          node tools/test_web.cjs
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: web-dist
+      - uses: actions/configure-pages@v5
+        with:
+          enablement: true
+      - uses: actions/deploy-pages@v4
+        id: deployment

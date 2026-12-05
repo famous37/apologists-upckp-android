@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "name": "Апологети / Apologists",
+  "short_name": "Апологети",
+  "description": "Early Christian writings / Твори ранньохристиянських авторів",
+  "lang": "uk",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3ead8",
+  "theme_color": "#733E2D",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
