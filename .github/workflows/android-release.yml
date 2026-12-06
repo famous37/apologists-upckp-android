@@ -144,4 +144,4 @@ jobs:
           cp signed-release/Apologists-signed.apk "Apologists-$version-signed.apk"
           cp signed-release/Apologists-signed.aab "Apologists-$version-signed.aab"
           sha256sum "Apologists-$version-signed.apk" "Apologists-$version-signed.aab" > SHA256SUMS.txt
-          gh release create "$tag" "Apologists-$version-signed.apk" "Apologists-$version-signed.aab" SHA256SUMS.txt signed-release/certificate-sha256.txt store-listing.zip --target "$GITHUB_SHA" --latest --title "Апологети · $version (постійний підпис)" --notes 'Стабільна версія. Постійний підпис APK та AAB перевірено. Англомовні твори Тертуліана вилучено для окремого застосунка. Збережено 12 англомовних та 17 українських текстових одиниць. APK для GitHub підтримує перевірку оновлень; AAB для Google Play не має зовнішнього оновлювача та мережевих дозволів. Оновлення з 1.0.2 сумісне за підписом.'
+          gh release create "$tag" "Apologists-$version-signed.apk" "Apologists-$version-signed.aab" SHA256SUMS.txt signed-release/certificate-sha256.txt store-listing.zip --target "$GITHUB_SHA" --latest --title "Апологети / Apologists · $version Stable" --notes-file RELEASE.md

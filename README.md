@@ -4,11 +4,11 @@
 
 [English](#english) · [Українська](#українська)
 
-**1.0.3 Stable** · Android + Web · UA / EN
+**Stable** · Android + Web · UA / EN
 
 [Web reader / Браузерна версія](https://famous37.github.io/apologists-upckp-android/) — responsive, offline-capable / адаптивне читання, підтримка офлайн.
 
-[Download APK](https://github.com/famous37/apologists-upckp-android/releases/download/apologists-v1.0.3/Apologists-1.0.3-signed.apk) · [Google Play AAB](https://github.com/famous37/apologists-upckp-android/releases/download/apologists-v1.0.3/Apologists-1.0.3-signed.aab)
+[Android APK & Google Play AAB](https://github.com/famous37/apologists-upckp-android/releases/latest)
 
 ## English
 
